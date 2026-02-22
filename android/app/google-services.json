@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765372871404",
+    "project_id": "realchat-39ca3",
+    "storage_bucket": "realchat-39ca3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765372871404:android:5a7417875a6383152dabc9",
+        "android_client_info": {
+          "package_name": "com.realchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_qTrwdueMMQr2ZDUlLXZn51MmgHq_uKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
